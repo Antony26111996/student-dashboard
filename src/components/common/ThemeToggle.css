@@ -1,0 +1,58 @@
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.theme-toggle:hover { background: var(--bg-tertiary); }
+
+.toggle-track {
+  position: relative;
+  width: 52px;
+  height: 26px;
+  background: var(--info-light);
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+  justify-content: space-between;
+  transition: background 0.3s ease;
+  border: 1.5px solid var(--info);
+}
+
+.toggle-track.dark {
+  background: #1e1b4b;
+  border-color: #6366f1;
+}
+
+.toggle-icon {
+  font-size: 12px;
+  line-height: 1;
+  z-index: 1;
+  transition: opacity 0.3s;
+}
+
+.toggle-track .sun  { opacity: 1; }
+.toggle-track.dark .sun  { opacity: 0.3; }
+.toggle-track .moon { opacity: 0.3; }
+.toggle-track.dark .moon { opacity: 1; }
+
+.toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: var(--info);
+  border-radius: 50%;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background 0.3s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-track.dark .toggle-thumb {
+  transform: translateX(26px);
+  background: #6366f1;
+}

@@ -1,0 +1,70 @@
+.faculty-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e3a5f 100%);
+  border-radius: var(--border-radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 24px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.faculty-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.faculty-banner-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 3px;
+}
+
+.faculty-banner-info {
+  font-size: 13px;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 4px;
+}
+
+.faculty-banner-id {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  font-family: monospace;
+}
+
+.faculty-banner-right {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.faculty-quick-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: rgba(255,255,255,0.08);
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+
+.fqi-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fqi-value {
+  font-size: 13px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .faculty-banner { flex-direction: column; align-items: flex-start; }
+  .faculty-banner-right { gap: 10px; }
+}

@@ -1,0 +1,10 @@
+import './LoadingSpinner.css';
+
+export default function LoadingSpinner({ size = 36, text = '' }) {
+  return (
+    <div className="spinner-wrap">
+      <div className="spinner" style={{ width: size, height: size }} />
+      {text && <p className="spinner-text">{text}</p>}
+    </div>
+  );
+}
